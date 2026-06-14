@@ -1,0 +1,12 @@
+{
+  "domain": "thermostat_manager",
+  "name": "Multizone Climate Scheduler",
+  "codeowners": ["@JohnPeltonen"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/JohnPeltonen/ha-multizone-climate-scheduler",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/JohnPeltonen/ha-multizone-climate-scheduler/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
